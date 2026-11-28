@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Banco de dados local (é recriado automaticamente)
+banco.db
+instance/
+*.db
+
+# Variáveis de ambiente e editor
+.env
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Fotos enviadas pelos usuários (mantém só a imagem padrão)
+static/uploads/*
+!static/uploads/padrao.png
